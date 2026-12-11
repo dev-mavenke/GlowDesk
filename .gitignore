@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+frontend/.env.local
+backend/.env
+backend/.env.*
+!backend/.env.example
+npm-debug.log*
+*.log
+.DS_Store
+.neon

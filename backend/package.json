@@ -1,0 +1,28 @@
+{
+  "name": "glowdesk-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node src/db/migrate.js",
+    "diagnose": "node src/db/diagnose.js",
+    "seed": "node src/db/seed.js",
+    "test:integration": "node --test test/db.integration.test.js",
+    "test": "node --test test/analytics.test.js test/notifications.test.js test/db.integration.test.js",
+    "check": "node --check src/server.js && node --check src/analytics.js && node --check src/notifications.js && node --check src/db/config.js && node --check src/db/migrate.js && node --check src/db/diagnose.js && node --check src/db/seed.js && node --check test/analytics.test.js && node --check test/db.integration.test.js && node --check test/notifications.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jose": "^6.2.5",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "zod": "^3.24.1"
+  }
+}
